@@ -1,0 +1,16 @@
+{
+  "name": "Shade Seeker — Shaded Walk & Bike Maps",
+  "short_name": "Shade Seeker",
+  "description": "Find the coolest walking and biking route and the shadiest side of every street using building and tree shadows.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
