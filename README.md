@@ -39,6 +39,8 @@ npm run build
 - Weather & Solar Radiation: [Open-Meteo](https://open-meteo.com)
 - Geocoding: [Photon](https://photon.komoot.io) & [Nominatim](https://nominatim.openstreetmap.org)
 
+Co-authored-by: Gemini <gemini@google.com>
+
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
