@@ -8,6 +8,9 @@ Shade Seeker is a zero-API-key, interactive web app and installable iOS/mobile P
 
 ![Built with Google Gemini](https://img.shields.io/badge/Built%20with-Google%20Gemini%20(Antigravity)-4285F4?logo=googlegemini&logoColor=white)
 
+### Scan to Open on Your Phone
+![Shade Seeker QR Code](https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=https%3A%2F%2Fshade-seeker.vercel.app)
+
 ## Features
 
 - **Coolest Route & Side-of-Road Guidance:** Compares the left and right sidewalks of every street and routes you along the shadiest path (`Coolest`, `Balanced`, `Fastest`).
