@@ -6,6 +6,8 @@ Shade Seeker is a zero-API-key, interactive web app and installable iOS/mobile P
 
 **Live App:** [https://shade-seeker.vercel.app](https://shade-seeker.vercel.app)
 
+![Built with Google Gemini](https://img.shields.io/badge/Built%20with-Google%20Gemini%20(Antigravity)-4285F4?logo=googlegemini&logoColor=white)
+
 ## Features
 
 - **Coolest Route & Side-of-Road Guidance:** Compares the left and right sidewalks of every street and routes you along the shadiest path (`Coolest`, `Balanced`, `Fastest`).
@@ -39,7 +41,9 @@ npm run build
 - Weather & Solar Radiation: [Open-Meteo](https://open-meteo.com)
 - Geocoding: [Photon](https://photon.komoot.io) & [Nominatim](https://nominatim.openstreetmap.org)
 
-Co-authored-by: Gemini <gemini@google.com>
+## Acknowledgments
+
+Built with assistance from **Google Gemini** via **Antigravity**.
 
 ## License
 
