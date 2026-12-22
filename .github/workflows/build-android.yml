@@ -31,7 +31,19 @@ jobs:
 
       - name: Install Capacitor & add Android platform
         run: |
-          npm install --no-save @capacitor/core @capacitor/cli @capacitor/android
+          rm -f capacitor.config.ts capacitor.config.json
+          cat <<'EOF' > capacitor.config.json
+          {
+            "appId": "com.shabab.shadeseeker",
+            "appName": "Shade Seeker",
+            "webDir": "dist",
+            "server": {
+              "url": "https://shade-seeker.vercel.app",
+              "cleartext": false
+            }
+          }
+          EOF
+          npm install --no-save @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7
           npx cap add android
           npx cap sync android
 
